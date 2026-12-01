@@ -13,3 +13,6 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 venv/
+
+# Mở ngoại lệ cho file hướng dẫn và file mẫu xlsx
+!data/output_data_partial_template.xlsx
