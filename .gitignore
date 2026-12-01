@@ -1,0 +1,15 @@
+# Bỏ qua dữ liệu thô và model weights nặng
+data/*
+!data/README.md
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.csv
+*.zip
+
+# Bỏ qua file hệ thống và môi trường ảo
+__pycache__/
+.ipynb_checkpoints/
+.env
+venv/

@@ -1,0 +1,85 @@
+9.6s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.6s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.6s 3 0.00s - to python to disable frozen modules.
+9.6s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.4s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.4s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.4s 7 0.00s - to python to disable frozen modules.
+10.4s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+17.3s 9 FAST_MODE: False
+17.3s 10 Output directory: /kaggle/working/paper_ready_v3_tuned
+28.2s 11 Dataset shape: (6987, 33)
+28.2s 12 Missing required columns: []
+28.2s 13 Duplicate CODE: 0
+30.3s 14 EXP2 tuning: outcome=FAIL, target=B, model=Logistic Regression
+31.3s 15 EXP2 tuning: outcome=FAIL, target=B, model=Random Forest
+310.0s 16 EXP2 tuning: outcome=FAIL, target=B, model=XGBoost
+332.8s 17 EXP2 tuning: outcome=FAIL, target=C, model=Logistic Regression
+334.3s 18 EXP2 tuning: outcome=FAIL, target=C, model=Random Forest
+616.1s 19 EXP2 tuning: outcome=FAIL, target=C, model=XGBoost
+648.8s 20 EXP2 tuning: outcome=FAIL, target=D, model=Logistic Regression
+650.2s 21 EXP2 tuning: outcome=FAIL, target=D, model=Random Forest
+889.2s 22 EXP2 tuning: outcome=FAIL, target=D, model=XGBoost
+916.6s 23 EXP2 tuning: outcome=FAIL, target=E, model=Logistic Regression
+918.3s 24 EXP2 tuning: outcome=FAIL, target=E, model=Random Forest
+1208.3s 25 EXP2 tuning: outcome=FAIL, target=E, model=XGBoost
+1243.5s 26 EXP2 tuning: outcome=FAIL, target=F, model=Logistic Regression
+1245.2s 27 EXP2 tuning: outcome=FAIL, target=F, model=Random Forest
+1531.3s 28 EXP2 tuning: outcome=FAIL, target=F, model=XGBoost
+1561.8s 29 EXP2 tuning: outcome=FAIL, target=G, model=Logistic Regression
+1563.3s 30 EXP2 tuning: outcome=FAIL, target=G, model=Random Forest
+1861.3s 31 EXP2 tuning: outcome=FAIL, target=G, model=XGBoost
+1900.6s 32 EXP2 tuning: outcome=FAIL, target=H, model=Logistic Regression
+1902.6s 33 EXP2 tuning: outcome=FAIL, target=H, model=Random Forest
+2149.2s 34 EXP2 tuning: outcome=FAIL, target=H, model=XGBoost
+2183.0s 35 EXP2 tuning: outcome=STRUGGLE, target=B, model=Logistic Regression
+2183.9s 36 EXP2 tuning: outcome=STRUGGLE, target=B, model=Random Forest
+2443.5s 37 EXP2 tuning: outcome=STRUGGLE, target=B, model=XGBoost
+2462.3s 38 EXP2 tuning: outcome=STRUGGLE, target=C, model=Logistic Regression
+2463.3s 39 EXP2 tuning: outcome=STRUGGLE, target=C, model=Random Forest
+2727.1s 40 EXP2 tuning: outcome=STRUGGLE, target=C, model=XGBoost
+2755.6s 41 EXP2 tuning: outcome=STRUGGLE, target=D, model=Logistic Regression
+2757.0s 42 EXP2 tuning: outcome=STRUGGLE, target=D, model=Random Forest
+3005.0s 43 EXP2 tuning: outcome=STRUGGLE, target=D, model=XGBoost
+3031.6s 44 EXP2 tuning: outcome=STRUGGLE, target=E, model=Logistic Regression
+3032.9s 45 EXP2 tuning: outcome=STRUGGLE, target=E, model=Random Forest
+3331.1s 46 EXP2 tuning: outcome=STRUGGLE, target=E, model=XGBoost
+3365.1s 47 EXP2 tuning: outcome=STRUGGLE, target=F, model=Logistic Regression
+3366.6s 48 EXP2 tuning: outcome=STRUGGLE, target=F, model=Random Forest
+3631.8s 49 EXP2 tuning: outcome=STRUGGLE, target=F, model=XGBoost
+3661.2s 50 EXP2 tuning: outcome=STRUGGLE, target=G, model=Logistic Regression
+3662.7s 51 EXP2 tuning: outcome=STRUGGLE, target=G, model=Random Forest
+3942.8s 52 EXP2 tuning: outcome=STRUGGLE, target=G, model=XGBoost
+3979.5s 53 EXP2 tuning: outcome=STRUGGLE, target=H, model=Logistic Regression
+3981.2s 54 EXP2 tuning: outcome=STRUGGLE, target=H, model=Random Forest
+4235.5s 55 EXP2 tuning: outcome=STRUGGLE, target=H, model=XGBoost
+4271.8s 56 H tuning: outcome=FAIL, model=Logistic Regression
+4273.2s 57 H tuning: outcome=FAIL, model=Random Forest
+4505.3s 58 H tuning: outcome=FAIL, model=XGBoost
+4532.2s 59 H tuning: outcome=STRUGGLE, model=Logistic Regression
+4533.6s 60 H tuning: outcome=STRUGGLE, model=Random Forest
+4787.2s 61 H tuning: outcome=STRUGGLE, model=XGBoost
+6677.8s 62 FAIL high correlations > .90: [('HIST_TOTAL_EXTRA_ATTEMPTS', 'HIST_RETAKEN_COURSES', np.float64(0.9158066967715042)), ('HIST_PRE_FAIL_COUNT', 'HIST_FAIL_COUNT', np.float64(0.9438379701626782))]
+6677.8s 63 \n FAIL
+6678.4s 64 STRUGGLE high correlations > .90: [('HIST_TOTAL_EXTRA_ATTEMPTS', 'HIST_RETAKEN_COURSES', np.float64(0.9158066967715042)), ('HIST_PRE_FAIL_COUNT', 'HIST_FAIL_COUNT', np.float64(0.9438379701626782))]
+6678.4s 65 \n STRUGGLE
+6678.5s 66 RUN_NESTED_EXP5=False: optional nested EXP5 skipped.
+6678.8s 67 Saved: /kaggle/working/paper_ready_v3_tuned/paper_ready_academic_risk_results_v3_tuned.xlsx
+6678.8s 68 Figures saved in: /kaggle/working/paper_ready_v3_tuned
+6682.8s 69 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+6682.8s 70 cells[i][c] = re.sub('\\\\\|', '|', cell)
+6683.1s 71 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+6683.1s 72 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+6684.0s 73 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+6684.1s 74 [NbConvertApp] Writing 627055 bytes to __notebook__.ipynb
+6687.4s 75 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+6688.4s 76 [NbConvertApp] Support files will be in __results___files/
+6688.4s 77 [NbConvertApp] Making directory __results___files
+6688.4s 78 [NbConvertApp] Making directory __results___files
+6688.4s 79 [NbConvertApp] Making directory __results___files
+6688.4s 80 [NbConvertApp] Making directory __results___files
+6688.4s 81 [NbConvertApp] Making directory __results___files
+6688.4s 82 [NbConvertApp] Making directory __results___files
+6688.4s 83 [NbConvertApp] Making directory __results___files
+6688.4s 84 [NbConvertApp] Making directory __results___files
+6688.4s 85 [NbConvertApp] Writing 581914 bytes to __results__.html
