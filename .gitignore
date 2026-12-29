@@ -6,7 +6,6 @@ data/*
 *.h5
 *.ckpt
 *.csv
-*.zip
 
 # Bỏ qua file hệ thống và môi trường ảo
 __pycache__/
